@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panda Coffee</title>
+
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+    <script src="jquery-3.7.1.min.js"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Oswald:wght@200..700&family=Roboto:wght@100;400;700&display=swap" rel="stylesheet">
+
+    <link rel="icon" sizes="512x512" href="imagenes/cafe.jpg" type="image/jpg">
+</head>
+
+<body>
+
+    <div id="contenedor">
+
+       
+        <header class="slider">
+            <img src="imagenes/vecteezy_ai-generated-two-cups-of-coffee-with-coffee-beans-on-a_35627233.jpeg" alt="coffe1">
+            <img src="imagenes/coffe2.jpg" alt="coffe2">
+            <img src="imagenes/vecteezy_ai-generated-coffee-cup-on-the-table_35382878.jpeg" alt="coffee3">
+        </header>
+
+        <h1>NUESTROS PRODUCTOS</h1>
+
+        <main class="areas">
+
+            <div class="producto1">
+                <h3>Café Espresso</h3>
+                <p>Un café intenso y concentrado, obtenido al hacer pasar agua caliente a presión por café finamente molido.</p>
+                <p>Ideal para quienes disfrutan sabores fuertes y aromáticos.</p>
+                <img src="imagenes/cafe-expreso.jpg" alt="expreso">
+            </div>
+
+            <div class="producto2">
+                <h3>Café Americano</h3>
+                <p>Preparado agregando agua caliente a un espresso, resultando en un sabor más suave pero con aroma fuerte.</p>
+                <p>Perfecto para quienes prefieren un café menos intenso.</p>
+                <img src="imagenes/americano.jpeg" alt="americano">
+            </div>
+
+            <div class="producto3">
+                <h3>Café Capuccino</h3>
+                <p>Mezcla equilibrada de espresso, leche caliente y espuma.</p>
+                <p>Con un sabor cremoso y aromático.</p>
+                <img src="imagenes/Guia-Cappuccino.jpg" alt="capuccino">
+            </div>
+
+            <div class="producto4">
+                <h3>Café Latte</h3>
+                <p>Similar al capuccino pero con más leche y menos espuma.</p>
+                <p>Suave, cremoso y muy popular.</p>
+                <img src="imagenes/latte.jpg" alt="latte">
+            </div>
+
+            <div class="producto5">
+                <h3>Café Mocaccino (Moka)</h3>
+                <p>Deliciosa combinación de espresso, chocolate y leche.</p>
+                <p>Dulce y aromático para amantes del cacao.</p>
+                <img src="imagenes/mocachino.jpeg" alt="moca">
+            </div>
+
+            <div class="producto6">
+                <h3>Escríbenos</h3>
+                <form>
+                    <label>Nombre y Apellido</label>
+                    <input type="text" name="nombre"><br><br>
+
+                    <label>Celular</label>
+                    <input type="tel" name="celular" maxlength="9"><br><br>
+
+                    <label>Correo Electrónico</label>
+                    <input type="email" name="correo" required><br><br>
+
+                    <input class="btn" type="submit" value="Enviar">
+                </form>
+            </div>
+
+        </main>
+
+        <footer class="derechos">
+            <p>© Panda Coffee Perú 2025</p>
+            <p>Dirección: Av. Bolognesi 1084 - Santa Anita, Lima, Perú</p>
+
+            <p>
+                <a href="https://api.whatsapp.com/send/?phone=51985674135" target="_blank"><i class="fab fa-whatsapp"></i></a> |
+                <a href="https://www.facebook.com/share/1BZ8GphfDC/" target="_blank"><i class="fab fa-facebook"></i></a> |
+                <a href="https://www.instagram.com/j_albornoz09" target="_blank"><i class="fab fa-instagram"></i></a>
+            </p>
+        </footer>
+
+    </div>
+
+   
+    <script>
+        $(document).ready(function () {
+            let index = 0;
+            const imgs = $(".slider img");
+            const total = imgs.length;
+
+            setInterval(() => {
+                imgs.eq(index).fadeOut(800);
+                index = (index + 1) % total;
+                imgs.eq(index).fadeIn(800);
+            }, 3000);
+        });
+    </script>
+
+</body>
+</html>

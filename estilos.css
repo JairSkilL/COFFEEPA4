@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+#contenedor {
+  width: 100%;
+  margin: auto;
+  background: linear-gradient(#ffffff, #c8a68c);
+  padding: 10px;
+}
+
+
+header.slider {
+  width: 100%;
+  height: 450px;
+  position: relative;
+  overflow: hidden;
+}
+
+header.slider img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: none;
+}
+
+header.slider img:first-child {
+  display: block;
+}
+
+
+h1 {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 3em;
+  text-align: center;
+  padding: 40px;
+  animation: crecer 3s infinite ease-in-out;
+}
+
+@keyframes crecer {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.6); }
+  100% { transform: scale(1); }
+}
+
+
+.areas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  padding: 20px;
+}
+
+@media (max-width: 900px) {
+  .areas { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .areas { grid-template-columns: 1fr; }
+}
+
+
+.areas h3 {
+  font-family: "Oswald", sans-serif;
+  letter-spacing: 1px;
+  padding: 5px;
+  font-size: 2em;
+  text-align: center;
+}
+
+.areas p {
+  font-family: "Roboto", sans-serif;
+  text-align: justify;
+  padding: 5px;
+}
+
+
+.areas img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+
+input {
+  width: 100%;
+  padding: 8px;
+}
+
+.btn {
+  background-color: darkblue;
+  border: none;
+  padding: 10px;
+  color: white;
+  border-radius: 8px;
+  width: 100%;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: lightslategray;
+}
+
+
+.derechos {
+  background-color: #4a3327;
+  color: whitesmoke;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 20px;
+}
+
+.derechos a {
+  color: black;
+  font-size: 35px;
+  margin: 0 10px;
+  
+}
+
+.derechos a:hover {
+  color: #80634d;
+}
+
+.derechos p {
+  font-family: 'Times New Roman', Times, serif;
+  text-align: center;
+  font-size: 1em;
+  padding: 5px;
+  color: whitesmoke;
+}
